@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the associated preprint."
+title: "Execution Realism and Reproducibility in LLM-Based Trading Systems: A Systematic Scoping Review and Evidence Audit"
+type: software
+authors:
+  - family-names: Yao
+    given-names: Junyi
+    orcid: "https://orcid.org/0009-0005-6375-2503"
+  - family-names: Zheng
+    given-names: Zihao
+  - family-names: Li
+    given-names: Baichuan
+version: 1.0.0
+date-released: 2026-12-18
+repository-code: "https://github.com/Kylinny/llm-trading-reproducibility-audit"
+url: "https://arxiv.org/abs/2606.08285"
+identifiers:
+  - type: doi
+    value: "10.48550/arXiv.2606.08285"
+    description: "Associated arXiv preprint"
+license: MIT
+

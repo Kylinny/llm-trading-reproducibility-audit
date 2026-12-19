@@ -1,0 +1,30 @@
+{
+  "universe": [
+    "ABBV",
+    "ADBE",
+    "AMD",
+    "AVGO",
+    "BAC",
+    "BRK-B",
+    "COST",
+    "CVX",
+    "GE",
+    "HD",
+    "HPQ",
+    "JNJ",
+    "JPM",
+    "LLY",
+    "MA",
+    "MRK",
+    "NFLX",
+    "PEP",
+    "PG",
+    "UNH",
+    "XOM"
+  ],
+  "benchmark": "SPY",
+  "start_date": "2020-01-02",
+  "end_date": "2023-07-28",
+  "num_trading_days": 899,
+  "data_source_note": "Public daily OHLCV mirror snapshot downloaded from GitHub; all series truncated to the common overlap window."
+}

@@ -1,0 +1,17 @@
+\section{Introduction}
+
+Execution realism has become a central comparability problem in research on large-language-model-based trading. Large language models (LLMs) now support finance-oriented retrieval, reasoning, decision support, and autonomous workflows. Recent systems gather heterogeneous information, maintain memory, deliberate over market scenarios, and coordinate analyst, trader, and risk-management roles \cite{survey2024,tradinggpt2023,stockagent2024,tradingagents2024}. Their architectural appeal is clear: financial decisions combine prices, filings, news, macroeconomic signals, and portfolio constraints under changing regimes \cite{finmem2023,finagent2024,cryptotrade2024}.
+
+Evaluation practice has not matured at the same pace. A reported return depends not only on the decision model but also on when information became available, when orders could execute, whether costs and slippage were charged, how the asset universe was formed, how out-of-sample periods were selected, and whether code, prompts, model versions, and data snapshots were documented. Empirical finance has long shown that data snooping, backtest overfitting, and omitted trading costs can inflate apparent performance \cite{white2000reality,sullivan1999datasnooping,bailey2014deflated,korajczyk2004momentum}. LLM workflows add further provenance and version-control risks because language, retrieval, memory, and tool use may each alter the effective information set.
+
+Existing surveys provide valuable architecture-centered maps of financial LLMs and trading agents \cite{survey2024,agentictrading2026}. The present study addresses a different question: among LLM-based systems connected to trading, portfolio construction, alpha research, market simulation, or trade-relevant decisions, which execution and reproducibility assumptions are recoverable from the public record, and where do reporting gaps prevent economic interpretation or independent reproduction? We answer this question through a bounded systematic scoping review reported with PRISMA-ScR and PRISMA-S guidance, together with a nested study-level evidence audit. Unlike architecture-centered evidence maps, the unit of analysis here is the public evidence supporting each execution assumption: every code is tied to a study-level record and recoverable passage, and heterogeneous system types are synthesized only within descriptive subgroups.
+
+The contributions are as follows:
+\begin{enumerate}
+\item We define and archive a reproducible, date-bounded search, deduplication, screening, retrieval, and version-reconciliation workflow for trade-relevant LLM studies.
+\item We chart point-in-time discipline, temporal splits, held-out evaluation, transaction costs and turnover, execution semantics, universe construction, and artifact availability using explicit Y/P/NR/N/A rules and source anchors.
+\item We separate machine-assisted retrieval and passage detection from final human eligibility and coding decisions, and provide independent blind validation worksheets for two authors.
+\item We organize the evidence into direct-trading, portfolio or alpha-construction, and benchmark or decision-evaluation subgroups without treating heterogeneous outcomes as a common meta-analytic estimand.
+\item We distinguish recoverability from study quality and predictive validity, avoiding a composite score that would pool inapplicable criteria across heterogeneous study types.
+\item We derive a minimum reporting checklist for future authors, reviewers, and benchmark designers.
+\end{enumerate}

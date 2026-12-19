@@ -1,0 +1,677 @@
+\begin{thebibliography}{100}
+
+\bibitem{survey2024}
+Han Ding, Yinheng Li, Junhao Wang, Hang Chen, Doudou Guo, and Yunbai Zhang.
+\newblock Large language model agent in financial trading: A survey.
+\newblock {\em arXiv preprint arXiv:2408.06361}, 2024.
+
+\bibitem{tradinggpt2023}
+Yang Li, Yangyang Yu, Haohang Li, Zhi Chen, and Khaldoun Khashanah.
+\newblock {TradingGPT}: Multi-agent system with layered memory and distinct
+  characters for enhanced financial trading performance.
+\newblock {\em arXiv preprint arXiv:2309.03736}, 2023.
+
+\bibitem{stockagent2024}
+Chong Zhang, Xinyi Liu, Zhongmou Zhang, Mingyu Jin, Lingyao Li, Zhenting Wang,
+  Wenyue Hua, Dong Shu, Suiyuan Zhu, Xiaobo Jin, Sujian Li, Mengnan Du, and
+  Yongfeng Zhang.
+\newblock When {AI} meets finance ({StockAgent}): Large language model-based
+  stock trading in simulated real-world environments.
+\newblock {\em arXiv preprint arXiv:2407.18957}, 2024.
+
+\bibitem{tradingagents2024}
+Yijia Xiao, Edward Sun, Di~Luo, and Wei Wang.
+\newblock {TradingAgents}: Multi-agents {LLM} financial trading framework.
+\newblock {\em arXiv preprint arXiv:2412.20138}, 2024.
+
+\bibitem{finmem2023}
+Yangyang Yu, Haohang Li, Zhi Chen, Yuechen Jiang, Yang Li, Denghui Zhang, Rong
+  Liu, Jordan~W. Suchow, and Khaldoun Khashanah.
+\newblock {FinMem}: A performance-enhanced {LLM} trading agent with layered
+  memory and character design.
+\newblock {\em arXiv preprint arXiv:2311.13743}, 2023.
+
+\bibitem{finagent2024}
+Wentao Zhang, Lingxuan Zhao, Haochong Xia, Shuo Sun, Jiaze Sun, Molei Qin,
+  Xinyi Li, Yuqing Zhao, Yilei Zhao, Xinyu Cai, Longtao Zheng, Xinrun Wang, and
+  Bo~An.
+\newblock {FinAgent}: A multimodal foundation agent for financial trading:
+  Tool-augmented, diversified, and generalist.
+\newblock {\em arXiv preprint arXiv:2402.18485}, 2024.
+
+\bibitem{cryptotrade2024}
+Yuan Li, Bingqiao Luo, Qian Wang, Nuo Chen, Xu~Liu, and Bingsheng He.
+\newblock {CryptoTrade}: A reflective {LLM}-based agent to guide zero-shot
+  cryptocurrency trading.
+\newblock {\em arXiv preprint arXiv:2407.09546}, 2024.
+
+\bibitem{white2000reality}
+Halbert White.
+\newblock A reality check for data snooping.
+\newblock {\em Econometrica}, 68(5):1097--1126, 2000.
+
+\bibitem{sullivan1999datasnooping}
+Ryan Sullivan, Allan Timmermann, and Halbert White.
+\newblock Data-snooping, technical trading rule performance, and the bootstrap.
+\newblock {\em The Journal of Finance}, 54(5):1647--1691, 1999.
+
+\bibitem{bailey2014deflated}
+David~H. Bailey and Marcos L{\'o}pez~de Prado.
+\newblock The deflated sharpe ratio: Correcting for selection bias, backtest
+  overfitting, and non-normality.
+\newblock {\em The Journal of Portfolio Management}, 40(5):94--107, 2014.
+
+\bibitem{korajczyk2004momentum}
+Robert~A. Korajczyk and Ronnie Sadka.
+\newblock Are momentum profits robust to trading costs?
+\newblock {\em The Journal of Finance}, 59(3):1039--1082, 2004.
+
+\bibitem{agentictrading2026}
+Yihan Xia, Panpan You, Taotao Wang, Fang Liu, Han Qi, Xiaoxiao Wu, and Shengli
+  Zhang.
+\newblock Agentic trading: When {LLM} agents meet financial markets.
+\newblock {\em arXiv preprint arXiv:2605.19337}, 2026.
+
+\bibitem{bloomberggpt2023}
+Shijie Wu, Ozan Irsoy, Steven Lu, Vadim Dabravolski, Mark Dredze, Sebastian
+  Gehrmann, Prabhanjan Kambadur, David Rosenberg, and Gideon Mann.
+\newblock {BloombergGPT}: A large language model for finance.
+\newblock {\em arXiv preprint arXiv:2303.17564}, 2023.
+
+\bibitem{fingpt2023}
+Hongyang Yang, Xiao-Yang Liu, and Christina~Dan Wang.
+\newblock {FinGPT}: Open-source financial large language models.
+\newblock {\em arXiv preprint arXiv:2306.06031}, 2023.
+
+\bibitem{llmfinance2023}
+Yinheng Li, Shaofei Wang, Han Ding, and Hang Chen.
+\newblock Large language models in finance: A survey.
+\newblock {\em arXiv preprint arXiv:2311.10723}, 2023.
+
+\bibitem{finllms2024}
+Jean Lee, Nicholas Stevens, Soyeon~Caren Han, and Minseok Song.
+\newblock A survey of large language models in finance ({FinLLMs}).
+\newblock {\em arXiv preprint arXiv:2402.02315}, 2024.
+
+\bibitem{financebench2023}
+Pranab Islam, Anand Kannappan, Douwe Kiela, Rebecca Qian, Nino Scherrer, and
+  Bertie Vidgen.
+\newblock {FinanceBench}: A new benchmark for financial question answering.
+\newblock {\em arXiv preprint arXiv:2311.11944}, 2023.
+
+\bibitem{finben2024}
+Qianqian Xie, Weiguang Han, Zhengyu Chen, Ruoyu Xiang, Xiao Zhang, Yueru He,
+  Mengxi Xiao, Dong Li, Yongfu Dai, Duanyu Feng, Yijing Xu, Haoqiang Kang,
+  Ziyan Kuang, Chenhan Yuan, Kailai Yang, Zheheng Luo, Tianlin Zhang, Zhiwei
+  Liu, Guojun Xiong, Zhiyang Deng, Yuechen Jiang, Zhiyuan Yao, Haohang Li,
+  Yangyang Yu, Gang Hu, Jiajia Huang, Xiao-Yang Liu, Alejandro Lopez-Lira,
+  Benyou Wang, Yanzhao Lai, Hao Wang, Min Peng, Sophia Ananiadou, and Jimin
+  Huang.
+\newblock {FinBen}: A holistic financial benchmark for large language models.
+\newblock {\em arXiv preprint arXiv:2402.12659}, 2024.
+
+\bibitem{finrobot2024}
+Hongyang Yang, Boyu Zhang, Neng Wang, Cheng Guo, Xiaoli Zhang, Likun Lin,
+  Junlin Wang, Tianyu Zhou, Mao Guan, Runjia Zhang, and Christina~Dan Wang.
+\newblock {FinRobot}: An open-source {AI} agent platform for financial
+  applications using large language models.
+\newblock {\em arXiv preprint arXiv:2405.14767}, 2024.
+
+\bibitem{han2026interpretable}
+Xiao Han, Yao Xiao, Zhen Zhang, and Moxuan Zheng.
+\newblock Interpretable factor decomposition for decision intelligence in
+  large-scale financial markets: Evidence from china's {A}-share market.
+\newblock {\em arXiv preprint arXiv:2606.12843}, 2026.
+
+\bibitem{zhang2026bankruptcy}
+Zhen Zhang, Moxuan Zheng, Tongchen Zhang, Luyun Lin, Yiqing Wang, and Lixing
+  Lin.
+\newblock Bankruptcy prediction from 10-{K} narratives: Evidence from
+  interpretable text scores and accounting baselines.
+\newblock {\em arXiv preprint arXiv:2606.05623}, 2026.
+
+\bibitem{chatgptforecast2023}
+Alejandro Lopez-Lira and Yuehua Tang.
+\newblock Can {ChatGPT} forecast stock price movements? return predictability
+  and large language models.
+\newblock {\em arXiv preprint arXiv:2304.07619}, 2023.
+
+\bibitem{sentimenttrading2024}
+Kemal Kirtac and Guido Germano.
+\newblock Sentiment trading with large language models.
+\newblock {\em arXiv preprint arXiv:2412.19245}, 2024.
+
+\bibitem{alphaagents2025}
+Tianjiao Zhao, Jingrao Lyu, Stokes Jones, Harrison Garber, Stefano Pasquali,
+  and Dhagash Mehta.
+\newblock {AlphaAgents}: Large language model based multi-agents for equity
+  portfolio constructions.
+\newblock {\em arXiv preprint arXiv:2508.11152}, 2025.
+
+\bibitem{contesttrade2025}
+Li~Zhao, Rui Sun, Zuoyou Jiang, Bo~Yang, Yuxiao Bai, Mengting Chen, Xinyang
+  Wang, Jing Li, and Zuo Bai.
+\newblock {ContestTrade}: A multi-agent trading system based on internal
+  contest mechanism.
+\newblock {\em arXiv preprint arXiv:2508.00554}, 2025.
+
+\bibitem{expertteams2026}
+Kunihiro Miyazaki, Takanobu Kawahara, Stephen Roberts, and Stefan Zohren.
+\newblock Toward expert investment teams: A multi-agent {LLM} system with
+  fine-grained trading tasks.
+\newblock {\em arXiv preprint arXiv:2602.23330}, 2026.
+
+\bibitem{alphacrafter2026}
+Yishuo Yuan, Jiayi Sheng, Sirui Zeng, Jiaqi Wang, and Jiaheng Liu.
+\newblock {AlphaCrafter}: A full-stack multi-agent framework for
+  cross-sectional quantitative trading.
+\newblock {\em arXiv preprint arXiv:2605.05580}, 2026.
+
+\bibitem{mmdrex2025}
+Yang Chen, Yueheng Jiang, Zhaozhao Ma, Yuchen Cao, Jacky Keung, Kun Kuang,
+  Leilei Gan, Yiquan Wu, and Fei Wu.
+\newblock {MM-DREX}: Multimodal-driven dynamic routing of {LLM} experts for
+  financial trading.
+\newblock {\em arXiv preprint arXiv:2509.05080}, 2025.
+
+\bibitem{qrafti2026}
+Terence Lim, Kumar Muthuraman, and Michael Sury.
+\newblock {QRAFTI}: An agentic framework for empirical research in quantitative
+  finance.
+\newblock {\em arXiv preprint arXiv:2604.18500}, 2026.
+
+\bibitem{alphagpt2023}
+Saizhuo Wang, Hang Yuan, Leon Zhou, Lionel~M. Ni, Heung-Yeung Shum, and Jian
+  Guo.
+\newblock {Alpha-GPT}: Human-{AI} interactive alpha mining for quantitative
+  investment.
+\newblock {\em arXiv preprint arXiv:2308.00016}, 2023.
+
+\bibitem{quantagent2024}
+Saizhuo Wang, Hang Yuan, Lionel~M. Ni, and Jian Guo.
+\newblock {QuantAgent}: Seeking holy grail in trading by self-improving large
+  language model.
+\newblock {\em arXiv preprint arXiv:2402.03755}, 2024.
+
+\bibitem{stockgpt2024}
+Dat Mai.
+\newblock {StockGPT}: A {GenAI} model for stock prediction and trading.
+\newblock {\em arXiv preprint arXiv:2404.05101}, 2024.
+
+\bibitem{alphaagent2025}
+Ziyi Tang, Zechuan Chen, Jiarui Yang, Jiayao Mai, Yongsen Zheng, Keze Wang,
+  Jinrui Chen, and Liang Lin.
+\newblock {AlphaAgent}: {LLM}-driven alpha mining with regularized exploration
+  to counteract alpha decay.
+\newblock {\em arXiv preprint arXiv:2502.16789}, 2025.
+
+\bibitem{finrldeepseek2025}
+Mostapha Benhenda.
+\newblock {FinRL-DeepSeek}: {LLM}-infused risk-sensitive reinforcement learning
+  for trading agents.
+\newblock {\em arXiv preprint arXiv:2502.07393}, 2025.
+
+\bibitem{hubble2026}
+Runze Shi, Shengyu Yan, Yuecheng Cai, and Chengxi Lv.
+\newblock {Hubble}: An {LLM}-driven agentic framework for safe, diverse, and
+  reproducible alpha factor discovery.
+\newblock {\em arXiv preprint arXiv:2604.09601}, 2026.
+
+\bibitem{wang2026agenttracestotrust}
+Yiqi Wang, Jiaqi Zhang, Zhangkai Wu, Taotao Cai, Zirui Liu, Zequn Sun, Manqing
+  Dong, Mingkai Zheng, Yiqun Duan, Xuefei Yin, and Yanming Zhu.
+\newblock From agent traces to trust: A survey of evidence tracing and
+  execution provenance in {LLM} agents, 2026.
+
+\bibitem{wang2026mapgraph}
+Yiqi Wang, Zihao Yan, Jiaqi Zhang, Zhangkai Wu, Mingkai Zheng, Zequn Sun,
+  Yanming Zhu, and Taotao Cai.
+\newblock {MAP-Graph}: Provenance-aware shared memory for multi-agent
+  workflows, 2026.
+
+\bibitem{li2026memtx}
+Xiaoyang Li, Yiqi Wang, Haohui Lu, Zhi Chen, Mo~Li, Pingan Song, Mingkai Zheng,
+  and Taotao Cai.
+\newblock {MemTX}: Transactional belief commit for stateful agent memory, 2026.
+
+\bibitem{yu2026rollbackrepair}
+Caili Yu, Yiqi Wang, Jiaqi Zhang, Yiqun Duan, Mingkai Zheng, Zhangkai Wu, Kaize
+  Shi, and Taotao Cai.
+\newblock From faulty memories to corrected actions: Dependency-guided rollback
+  repair for memory-augmented agents, 2026.
+
+\bibitem{rma2026}
+Zelin Zhao, Bo~Yuan, Yuchen Zhu, Jaemoo Choi, and Yongxin Chen.
+\newblock {RMA}: An agentic system for research-level mathematical problems.
+\newblock In {\em COLM 2026 Workshop on Lifelong Agents: Learning, Aligning,
+  and Evolving}, 2026.
+
+\bibitem{proto2021}
+Zelin Zhao, Karan Samel, Binghong Chen, and Le~Song.
+\newblock {ProTo}: Program-guided transformer for program-guided tasks.
+\newblock In {\em Advances in Neural Information Processing Systems},
+  volume~34, pages 17021--17036. Curran Associates, Inc., 2021.
+
+\bibitem{zhao2021augmenting}
+Zelin Zhao, Chuang Gan, Jiajun Wu, Xiaoxiao Guo, and Joshua~B. Tenenbaum.
+\newblock Augmenting policy learning with routines discovered from a single
+  demonstration.
+\newblock In {\em Proceedings of the AAAI Conference on Artificial
+  Intelligence}, volume~35, pages 11024--11032, 2021.
+
+\bibitem{zhao2024grounding}
+Zelin Zhao, Fenglei Fan, Wenlong Liao, and Junchi Yan.
+\newblock Grounding and enhancing grid-based models for neural fields.
+\newblock In {\em Proceedings of the IEEE/CVF Conference on Computer Vision and
+  Pattern Recognition (CVPR)}, pages 19425--19435, 2024.
+
+\bibitem{zhao2022tracking}
+Zelin Zhao, Ze~Wu, Yueqing Zhuang, Boxun Li, and Jiaya Jia.
+\newblock Tracking objects as pixel-wise distributions.
+\newblock In {\em Computer Vision -- ECCV 2022}, pages 76--94. Springer, 2022.
+
+\bibitem{investorbench2024}
+Haohang Li, Yupeng Cao, Yangyang Yu, Shashidhar~Reddy Javaji, Zhiyang Deng,
+  Yueru He, Yuechen Jiang, Zining Zhu, Koduvayur Subbalakshmi, Guojun Xiong,
+  Jimin Huang, Lingfei Qian, Xueqing Peng, Qianqian Xie, and Jordan~W. Suchow.
+\newblock {INVESTORBENCH}: A benchmark for financial decision-making tasks with
+  {LLM}-based agent.
+\newblock {\em arXiv preprint arXiv:2412.18174}, 2024.
+
+\bibitem{aitrader2025}
+Tianyu Fan, Yuhao Yang, Yangqin Jiang, Yifei Zhang, Yuxuan Chen, and Chao
+  Huang.
+\newblock {AI-Trader}: Benchmarking autonomous agents in real-time financial
+  markets.
+\newblock {\em arXiv preprint arXiv:2512.10971}, 2025.
+
+\bibitem{portbench2026}
+Yuxuan Zhao, Sijia Chen, and Ningxin Su.
+\newblock {PortBench}: A correlation-aware, full-pipeline benchmark for
+  {LLM}-driven portfolio management.
+\newblock {\em arXiv preprint arXiv:2605.27887}, 2026.
+
+\bibitem{lookaheadbench2026}
+Mostapha Benhenda.
+\newblock {Look-Ahead-Bench}: A standardized benchmark of look-ahead bias in
+  point-in-time {LLMs} for finance.
+\newblock {\em arXiv preprint arXiv:2601.13770}, 2026.
+
+\bibitem{llmtrade2025}
+Alejandro Lopez-Lira.
+\newblock Can large language models trade? testing financial theories with
+  {LLM} agents in market simulations.
+\newblock {\em arXiv preprint arXiv:2504.10789}, 2025.
+
+\bibitem{lin2026volume}
+Luyun Lin, Lixing Lin, Zhen Zhang, Moxuan Zheng, and Yiqing Wang.
+\newblock A volume-price-adjusted {MACD} trading strategy with sensitivity
+  calibration for {U.S.} equity indices.
+\newblock {\em arXiv preprint arXiv:2604.26063}, 2026.
+
+\bibitem{wang2026timeseriesfoundationmodel}
+Yingshuo Wang, Xian Sun, Lingdong Kong, Wei Gao, Yanhang Li, Zhichao Fan, and
+  Zexin Zhuang.
+\newblock Do time series foundation model benchmarks hide regime-dependent
+  failures? evidence from traffic speed forecasting, 2026.
+
+\bibitem{wang2026embeddingfoundationmodelpredictions}
+Yingshuo Wang, Xian Sun, Yanhang Li, Zhichao Fan, and Zexin Zhuang.
+\newblock Embedding foundation model predictions in discrete-choice models with
+  structural guarantees, 2026.
+
+\bibitem{adversarialnews2026}
+Advije Rizvani, Giovanni Apruzzese, and Pavel Laskov.
+\newblock Adversarial news and lost profits: Manipulating headlines in
+  {LLM}-driven algorithmic trading.
+\newblock {\em arXiv preprint arXiv:2601.13082}, 2026.
+\newblock Accepted at IEEE SaTML 2026.
+
+\bibitem{tricco2018prismascr}
+Andrea~C. Tricco, Erin Lillie, Wasifa Zarin, Kelly~K. O'Brien, Heather
+  Colquhoun, Danielle Levac, David Moher, Micah D.~J. Peters, Tanya Horsley,
+  Laura Weeks, Susanne Hempel, Elie~A. Akl, Christine Chang, Jessie McGowan,
+  Lesley Stewart, Lisa Hartling, Adrian Aldcroft, Michael~G. Wilson, Chantelle
+  Garritty, Simon Lewin, Christina~M. Godfrey, Marilyn~T. Macdonald, Etienne~V.
+  Langlois, Karla Soares-Weiser, Jo~Moriarty, Tammy Clifford, Özge Tunçalp,
+  and Sharon~E. Straus.
+\newblock {PRISMA} extension for scoping reviews ({PRISMA-ScR}): Checklist and
+  explanation.
+\newblock {\em Annals of Internal Medicine}, 169(7):467--473, 2018.
+
+\bibitem{prisma2020}
+Matthew~J. Page, Joanne~E. McKenzie, Patrick~M. Bossuyt, Isabelle Boutron,
+  Tammy~C. Hoffmann, Cynthia~D. Mulrow, Larissa Shamseer, Jennifer~M. Tetzlaff,
+  Elie~A. Akl, Sue~E. Brennan, Roger Chou, Julie Glanville, Jeremy~M. Grimshaw,
+  Asbj{\o}rn Hr{\'o}bjartsson, Manoj~M. Lalu, Tianjing Li, Elizabeth~W. Loder,
+  Evan Mayo-Wilson, Steve McDonald, Luke~A. McGuinness, Lesley~A. Stewart,
+  James Thomas, Andrea~C. Tricco, Vivian~A. Welch, Penny Whiting, and David
+  Moher.
+\newblock The {PRISMA} 2020 statement: An updated guideline for reporting
+  systematic reviews.
+\newblock {\em BMJ}, 372:n71, 2021.
+
+\bibitem{rethlefsen2021prismas}
+Melissa~L. Rethlefsen, Shona Kirtley, Siw Waffenschmidt, Ana~Patricia Ayala,
+  David Moher, Matthew~J. Page, and Jonathan~B. Koffel.
+\newblock {PRISMA-S}: An extension to the {PRISMA} statement for reporting
+  literature searches in systematic reviews.
+\newblock {\em Systematic Reviews}, 10(1):39, 2021.
+
+\bibitem{prismaft002}
+Simona‐Vasilica Oprea and Adela Bârã.
+\newblock A multi-agent system based on llm for trading financial assets.
+\newblock Ovidius University Annals Economic Sciences Series, 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft003}
+Yuan Li, Bingqiao Luo, Qian Wang, Nuo Chen, Xu~Liu, and Bingsheng He.
+\newblock A reflective llm-based agent to guide zero-shot cryptocurrency
+  trading.
+\newblock RePEc: Research Papers in Economics, 2024.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft013}
+Agostino Capponi, Alfio Gliozzo, and Brian Zhu.
+\newblock Agentic ai for clustering, relationship discovery, and semantic
+  trading in prediction markets.
+\newblock arXiv (Cornell University), 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft015}
+TarakRam Nunna and Ananya Samala.
+\newblock Agentic ai in commodity trading: A comparative simulation study.
+\newblock International Journal of Advanced Computer Science and Applications,
+  2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft017}
+Ivan Letteri.
+\newblock Agenticaita: A proof-of-concept about deliberative multi-agent
+  reasoning for autonomous trading systems.
+\newblock arXiv (Cornell University), 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft026}
+Ziyao Zhou and Ronitt Mehra.
+\newblock An end-to-end llm enhanced trading system.
+\newblock RePEc: Research Papers in Economics, 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft028}
+Hangkai Zhang.
+\newblock Analysis of the application of large language models in three major
+  fields: Trading and portfolio management, financial risk management, and
+  financial text mining.
+\newblock Journal of innovation and development, 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft041}
+Liyuan Chen, Shilong Li, Jiangpeng Yan, Shuoling Liu, Qiang Yang, and Xiu Li.
+\newblock Cn-buzz2portfolio: A chinese-market dataset and benchmark for
+  llm-based macro and sector asset allocation from daily trending financial
+  news.
+\newblock arXiv (Cornell University), 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft042}
+Hanyong Cho and Jang~Ho Kim.
+\newblock Constructing a portfolio optimization benchmark framework for
+  evaluating large language models.
+\newblock arXiv (Cornell University), 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft046}
+Yoontae Hwang, Yaxuan Kong, Stefan Zohren, and Yongjae Lee.
+\newblock Decision-informed neural networks with large language model
+  integration for portfolio optimization.
+\newblock RePEc: Research Papers in Economics, 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft051}
+Jiandong Chen, Haochen Luo, Yuan Zhang, Chen Liu, and Qingfu Zhang.
+\newblock Evolutionary factor searching for sparse portfolio optimization using
+  large language models.
+\newblock arXiv (Cornell University), 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft053}
+Qian Wang, Yuchen Gao, Zhenheng Tang, Bingqiao Luo, Nuo Chen, and Bingsheng He.
+\newblock Exploring llm cryptocurrency trading through fact-subjectivity aware
+  reasoning.
+\newblock arXiv (Cornell University), 2024.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft054}
+David Byrd.
+\newblock Exploring sentiment manipulation by llm-enabled intelligent trading
+  agents.
+\newblock arXiv (Cornell University), 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft056}
+Ananya Unnikrishnan.
+\newblock Financial news-driven llm reinforcement learning for portfolio
+  management.
+\newblock RePEc: Research Papers in Economics, 2024.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft057}
+Tian Guo and Emmanuel Hauptmann.
+\newblock Fine-tuning large language models for stock return prediction using
+  newsflow.
+\newblock Conference on Empirical Methods in Natural Language Processing:
+  Industry Track (EMNLP), 2024.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft058}
+Kang Zhang, Osamu Yoshie, Lichao Sun, and Weiran Huang.
+\newblock Finllm-b: When large language models meet financial breakout trading.
+\newblock arXiv (Cornell University), 2024.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft059}
+B.~Liu and Ronghao Dang.
+\newblock Finpos: A position-aware trading agent system for real financial
+  markets.
+\newblock arXiv (Cornell University), 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft062}
+Guojun Xiong, Zhiyang Deng, Keyi Wang, Yupeng Cao, Haohang Li, Yangyang Yu,
+  Xueqing Peng, Mingquan Lin, Kaleb~E Smith, Xiao-Yang Liu, Jimin Huang, Sophia
+  Ananiadou, and Qianqian Xie.
+\newblock Flag-trader: Fusion llm-agent with gradient-based reinforcement
+  learning for financial trading.
+\newblock OpenAlex-indexed source, 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft064}
+Taojie Zhu, Wentao Zhao, Rui Sun, Beidi Luan, Jiacheng Lu, Sinuo Wang, Jing Li,
+  Daxin Jiang, Yonghong He, and Zuo Bai.
+\newblock From knowing to doing: A memory-controlled benchmark for llm trading
+  agents on stock markets.
+\newblock arXiv (Cornell University), 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft065}
+Abrar Hossain, Mufakir~Qamar Ansari, Haziq Jeelani, Monia Digra, and
+  Fayeq~Jeelani Syed.
+\newblock From text to returns: Using large language models for mutual fund
+  portfolio optimization and risk-adjusted allocation.
+\newblock arXiv (Cornell University), 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft069}
+Xiangyu Li, Yawen Zeng, Xiaofen Xing, Jin~Kai Xu, and Xixiong Xu.
+\newblock Hedgeagents: A balanced-aware multi-agent financial trading system.
+\newblock RePEc: Research Papers in Economics, 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft071}
+Renad Alsweed and Mohammed Alsuhaibani.
+\newblock Integrating large language models with deep reinforcement learning
+  for portfolio optimization.
+\newblock International Journal of Advanced Computer Science and Applications,
+  2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft079}
+Yoshia Abe, Shuhei Matsuo, Ryoma Kondo, and Ryohei Hisano.
+\newblock Leveraging large language models for institutional portfolio
+  management: Persona-based ensembles.
+\newblock arXiv (Cornell University), 2024.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft083}
+Jean~Direl nze kabeyene.
+\newblock Llm-gated finrl: Point-in-time risk auditing for reinforcement
+  learning in high-beta portfolio trading.
+\newblock Research Square, 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft084}
+Yichen Luo, Yebo Feng, Jiahua Xu, Paolo Tasca, and Yang Liu.
+\newblock Llm-powered multi-agent system for automated crypto portfolio
+  management.
+\newblock RePEc: Research Papers in Economics, 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft085}
+Yurii Kvasiuk, Tianyi Li, Owen Colegrove, and Moritz Münchmeyer.
+\newblock Madevolve: Evolutionary optimization of trading systems with large
+  language models.
+\newblock arXiv (Cornell University), 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft086}
+Marvin Luckianto and Alexander Agung~Santoso Gunawan.
+\newblock Marag-fin: An intelligent multi-agent rag-llm architecture
+  integrating financial news sentiment and time series data for data-driven
+  trading decision-making.
+\newblock International journal of intelligent engineering and systems, 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft087}
+Abhay~Kumar Srivastava, Sam Jung, and Spencer Mateega.
+\newblock Market-bench: Evaluating large language models on introductory
+  quantitative trading and market dynamics.
+\newblock arXiv (Cornell University), 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft091}
+Jared Chan~Xu Yang, Haokai Ma, and Yunshan Ma.
+\newblock Portfoliopilot: An agentic platform for financial portfolio
+  management algorithm development and evaluation.
+\newblock Proceedings of the AAAI Conference on Artificial Intelligence, 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft092}
+Avi Arora and Ritesh Malpani.
+\newblock Predictionmarketbench: A swe-bench-style framework for backtesting
+  trading agents on prediction markets.
+\newblock arXiv (Cornell University), 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft095}
+Jingfeng Pan and Jiahao Chen.
+\newblock Qtmrl: An agent for quantitative trading decision-making based on
+  multi-indicator guided reinforcement learning.
+\newblock arXiv (Cornell University), 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft097}
+Xiangyu Li, Yawen Zeng, Xiaofen Xing, Jin~Kai Xu, and Xixiong Xu.
+\newblock Quantagents: Towards multi-agent financial system via simulated
+  trading.
+\newblock arXiv (Cornell University), 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft102}
+Xiwen Chen, Wenhui Zhu, Songzhu Zheng, Kashif Rasul, Yueyue Deng, and Huayu Li.
+\newblock Sharp: A self-evolving human-auditable rubric policy for financial
+  trading agents.
+\newblock arXiv (Cornell University), 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft104}
+Weixian~Waylon Li, Mengyu Wang, and Tiejun Ma.
+\newblock Summoning the oracle to slay it: Mitigating look-ahead bias in
+  financial backtesting with large language models.
+\newblock arXiv (Cornell University), 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft105}
+Kelvin J.~L. Koa, Yunshan Ma, Yi~Xu, Ritchie Ng, Huanhuan Zheng, and Tat‐Seng
+  Chua.
+\newblock Temporal relational reasoning of large language models for detecting
+  stock portfolio crashes.
+\newblock RePEc: Research Papers in Economics, 2024.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft107}
+Yuxuan Ye, Jun Han, Ao~Hu, Juncheng Bu, Yiyi Chen, Liangjian Wen, Danilo
+  Mandic, Danny~Dongning Sun, Xu~Yinghui, and Zenglin Xu.
+\newblock The alpha illusion: Reported alpha from llm trading agents should not
+  be treated as deployment evidence.
+\newblock arXiv (Cornell University), 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft112}
+Zifan Song, Kaitao Song, Guosheng Hu, Qi~Ding, Junyao Gao, Xiao~Hua Wang,
+  Dongsheng Li, and Cairong Zhao.
+\newblock Trade in minutes! rationality-driven agentic system for quantitative
+  financial trading.
+\newblock arXiv (Cornell University), 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft119}
+Zhengzhe Yang.
+\newblock When valid signals fail: Regime boundaries between llm features and
+  rl trading policies.
+\newblock OpenAlex-indexed source, 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft009}
+Charidimos Papadakis.
+\newblock Adaptive multi-agent llm systems for financial trading: A framework
+  for realistic simulation and dynamic prompt optimization.
+\newblock DSpace - NTUA (National Technical University of Athens), 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft022}
+Wentao Zhang, Mingxuan Zhao, Jincheng Gao, Jieshun You, Huaiyu Jia, Yilei Zhao,
+  Bo~An, and Shuo Sun.
+\newblock Alphaforgebench: Benchmarking end-to-end trading strategy design with
+  large language models.
+\newblock arXiv (Cornell University), 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft034}
+P~D Winder, Christian Hildebrand, and Jochen Hartmann.
+\newblock Biased echoes: Large language models reinforce investment biases and
+  increase portfolio risks of private investors.
+\newblock PLoS ONE, 2025.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft098}
+Kaushik Yadav, Kaustubh Naik, Aditya Rane, and Om~Shimpi.
+\newblock Regiquant: A multi-agent llm and reinforcement-learning system for
+  regime-aware quantitative trading.
+\newblock International Research Journal of Modernization in Engineering
+  Technology and Science, 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{prismaft115}
+Minghan Li, Rachel Gonsalves, Weiyue Li, Sunghoon Yoon, and Mengyu Wang.
+\newblock Trusttrade: Human-inspired selective consensus reduces decision
+  uncertainty in llm trading agents.
+\newblock Research Square, 2026.
+\newblock Provisionally eligible record; metadata verified through OpenAlex.
+
+\bibitem{fan2026movingtargetlongitudinalaudit}
+Zhichao Fan, Yanhang Li, Zexin Zhuang, Xian Sun, and Yingshuo Wang.
+\newblock The moving target: A longitudinal audit of trust-benchmark score
+  drift across open-source chat {LLM} release lines, 2026.
+
+\end{thebibliography}

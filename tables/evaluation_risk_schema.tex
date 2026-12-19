@@ -1,0 +1,17 @@
+\begin{table*}[!t]
+\caption{Evaluation Assumptions That Determine Whether LLM Trading Results Are Economically Interpretable}
+\label{tab:evaluation_risks}
+\centering
+\begin{tabular}{p{0.18\textwidth}p{0.34\textwidth}p{0.36\textwidth}}
+\toprule
+Dimension & Coding Question & Why It Matters \\
+\midrule
+Point-in-time data & Are all inputs available before the decision time? & Prevents future information from entering prompts, retrieval, features, or benchmark labels. \\
+Temporal split & Are train, validation, tuning, and test periods explicitly dated? & Makes out-of-sample claims inspectable and reduces hidden tuning leakage. \\
+Execution timing & When does a signal become an executable order? & Distinguishes same-close, next-open, next-close, and delayed execution assumptions. \\
+Trading frictions & Are commissions, spreads, slippage, and turnover reported? & Determines whether active-strategy gains survive realistic implementation costs. \\
+Universe construction & Is the asset universe fixed using information available at the time? & Reduces survivorship and hindsight bias in stock or portfolio selection. \\
+Artifact release & Are code, prompts, data identifiers, and model versions documented? & Supports replication despite model drift, prompt sensitivity, and changing APIs. \\
+\bottomrule
+\end{tabular}
+\end{table*}

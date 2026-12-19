@@ -1,0 +1,29 @@
+\section{Provisional Review Results and Discussion}
+
+\subsection{Search Yield and Retrieval}
+
+The updated bounded search materially expands the evidence base beyond the earlier targeted review. Across eight query families, 796 query-level records were archived and 687 unique DOI/title records remained after deduplication. Cascading title/abstract rules provisionally removed 586 records: 308 failed the broad concept screen, 260 failed stricter title-level scope refinement, and 18 were secondary, non-investment, or non-empirical records identified during metadata/abstract triage. Full text was sought for 101 reports. Direct and fallback retrieval recovered 59 reports, while 42 could not be retrieved through the recorded open-access routes. This retrieval gap is itself a review limitation and is reported separately from substantive exclusion.
+
+The evidence scan prioritized 53 reports for full charting because their retrieved text contained both an empirical-evaluation signal and a trading, portfolio, alpha, or benchmark outcome. Six retrieved reports had insufficient empirical signal under the fixed rules and await author confirmation of their exclusion code. These counts remain provisional until the two blind eligibility and field-level coding packets are reconciled.
+
+The provisional evidence set also reflects the field's publication maturity. OpenAlex source metadata and persistent identifiers classify 13 reports as journal, conference, thesis, or other formally indexed venue records and 40 as preprint or repository versions. The review therefore separates stable methodological foundations from rapidly changing system reports and treats version reconciliation as part of evidence charting. Preprint prevalence is reported as a characteristic of the evidence base, not concealed through selective citation replacement.
+
+\input{tables/prisma_subgroup_summary_provisional}
+
+\subsection{Preliminary Reporting Pattern}
+
+The machine-assisted charting pass does not replace author coding, but it provides a reproducible diagnostic of where evidence is likely to be found. Among the 53 provisional rows, temporal-split and held-out-evaluation passages are recovered more often than implementation-ready cost passages. Execution language is heterogeneous: some reports identify next-day, market-order, fill-price, or simulator semantics, whereas others only mention rebalancing or generic trade execution. Artifact evidence ranges from explicit repository links to partial data-availability statements.
+
+The pattern is directionally consistent with the original 30-study audit, but the expanded search changes the denominator and introduces newer peer-reviewed, benchmark, cryptocurrency, and portfolio studies. The final manuscript therefore must not simply transplant the earlier aggregate counts. Final Y/P/NR/N/A totals, subgroup denominators, and study-level caveats will be recalculated after validation.
+
+\subsection{Implications for Evidence Quality}
+
+Three implications already follow from the expanded retrieval record. First, review transparency is inseparable from version control: preprints, conference versions, journal versions, and repository copies frequently overlap. Longitudinal evidence that benchmark scores drift across open-source model release lines reinforces the need to record the exact model and evaluation version \cite{fan2026movingtargetlongitudinalaudit}. Second, failure to retrieve a report is not evidence that the report lacks execution detail, so retrieval failures must not be coded as NR. Third, keyword presence is not equivalent to implementation-ready reporting. A passage that mentions transaction costs without specifying the rate or application rule supports at most partial recoverability.
+
+These distinctions sharpen the paper's contribution. The review is not a leaderboard of agent architectures and does not infer that more detailed reporting implies stronger predictive performance. It maps whether the public record permits readers to reconstruct when information became available, when a trade could execute, how frictions were applied, and which artifacts support replication.
+
+\subsection{Limitations of the Systematic Scoping Review}
+
+The review was not prospectively registered, and the dated protocol was reconstructed during a post-rejection redesign. OpenAlex supplies reproducible metadata and broad coverage but is not a substitute for every proprietary bibliographic database. The first-100 relevance-ranked cap for each query family may favor highly connected or lexically obvious studies and omit lower-ranked eligible work. Citation searching partly mitigates but does not eliminate that risk. Forty-two reports remained unretrieved after the recorded attempts, creating possible availability bias. The title/abstract rules may miss studies whose titles do not identify their LLM or trading component. The literature is also version-sensitive and changes quickly.
+
+Machine assistance was used to archive search results, deduplicate records, prioritize retrieval, extract candidate passages, and generate validation worksheets. It was not authorized to make final eligibility or evidence codes. Those decisions require two-author review and consensus. This separation is necessary because regular-expression hits can locate relevant language but cannot determine whether an assumption is sufficiently specified for reconstruction.

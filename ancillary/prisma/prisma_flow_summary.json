@@ -1,0 +1,34 @@
+{
+  "status": "provisional_pending_two_author_validation",
+  "search": {
+    "query_level_records_archived": 796,
+    "doi_or_title_duplicates_removed": 109,
+    "deduplicated_records_screened": 687,
+    "source": "openalex_search_summary.json"
+  },
+  "cascading_title_abstract_screening": {
+    "excluded_total": 586,
+    "excluded_no_finance_or_trading_concept": 280,
+    "excluded_no_llm_or_agent_concept": 28,
+    "excluded_title_level_scope_refinement": 260,
+    "excluded_secondary_review_or_perspective": 8,
+    "excluded_non_investment_trading_context": 7,
+    "excluded_conceptual_or_advisory_without_empirical_trade_evaluation": 3,
+    "reports_sought_for_retrieval": 101,
+    "sources": [
+      "title_abstract_screening.csv",
+      "fulltext_screening_triage.csv"
+    ]
+  },
+  "retrieval_and_full_text": {
+    "reports_not_retrieved": 42,
+    "full_text_reports_assessed": 59,
+    "low_empirical_signal_pending_exclusion_confirmation": 6,
+    "provisionally_eligible_for_evidence_charting": 53,
+    "sources": [
+      "fulltext_retrieval_log.csv",
+      "fulltext_recovery_log.csv",
+      "fulltext_evidence_scan.csv"
+    ]
+  }
+}

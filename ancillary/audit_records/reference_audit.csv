@@ -1,0 +1,35 @@
+citation_key,source_anchor,status_in_manuscript,primary_audit,known_risk,action_before_submission
+chatgptforecast2023,arXiv:2304.07619,primary,yes,model/news access affects replication,verify latest version metadata
+alphagpt2023,arXiv:2308.00016,primary,yes,alpha workflow not direct execution,verify latest version metadata
+alphagpttwo2024,arXiv:2402.09746,boundary, no,extension of Alpha-GPT line,keep in excluded-close table only
+tradinggpt2023,arXiv:2309.03736,primary,yes,execution assumptions partial,verify latest version metadata
+finmem2023,arXiv:2311.13743,primary,yes,artifact and cost treatment partial,verify latest version metadata
+quantagent2024,arXiv:2402.03755,primary,yes,signal-to-portfolio mapping unclear,verify latest version metadata
+finagent2024,arXiv:2402.18485,primary,yes,model/data release incomplete,verify latest version metadata
+sepstock2024,arXiv:2402.03659,primary,yes,prediction-to-execution bridge partial,verify latest version metadata
+finllama2024,arXiv:2403.12285,primary,yes,cost and portfolio implementation details partial,verify latest version metadata
+stockgpt2024,arXiv:2404.05101,primary,yes,not primarily an agent workflow,verify latest version metadata
+stockagent2024,arXiv:2407.18957,primary,yes,simulation-to-market transfer,verify latest version metadata
+cryptotrade2024,arXiv:2407.09546,primary,yes,venue and fee assumptions incomplete,verify latest version metadata
+fincon2024,arXiv:2407.06567,primary,yes,direct trading relevance task-dependent,verify latest version metadata
+tradingagents2024,arXiv:2412.20138,primary,yes,code/service dependency may affect replication,verify latest version metadata
+investorbench2024,arXiv:2412.18174,primary,yes,benchmark relation to execution is indirect,verify latest version metadata
+sentimenttrading2024,arXiv:2412.19245,primary,yes,portfolio cost treatment needs precise page anchor,verify latest version metadata
+openfinllms2024,arXiv:2408.11878,boundary,no,foundation-model suite not trading audit,keep as boundary/background only
+finrldeepseek2025,arXiv:2502.07393,primary,yes,preprint; cost/execution details require replication,verify latest version metadata
+alphaagent2025,arXiv:2502.16789,primary,yes,preprint; factor execution mapping separate,verify latest version metadata
+llmtrade2025,arXiv:2504.10789,primary,yes,simulation claims may not transfer,verify latest version metadata
+contesttrade2025,arXiv:2508.00554,primary,yes,preprint; code-level assumptions need audit,verify latest version metadata
+llmguidedrl2025,arXiv:2508.02366,primary,yes,workshop/preprint; artifact status incomplete,verify latest version metadata
+chainofalpha2025,arXiv:2508.06312,boundary,no,withdrawn record,keep excluded and avoid using as evidence
+alphaagents2025,arXiv:2508.11152,primary,yes,preprint; cost sensitivity unclear,verify latest version metadata
+mmdrex2025,arXiv:2509.05080,primary,yes,preprint; model/data availability incomplete,verify latest version metadata
+aitrader2025,arXiv:2512.10971,primary,yes,very recent preprint; verify identifier and availability before submission,verify latest version metadata
+adversarialnews2026,arXiv:2601.13082,primary,yes,security stress-test focus,verify accepted version metadata
+lookaheadbench2026,arXiv:2601.13770,primary,yes,benchmark version sensitive,verify latest version metadata
+expertteams2026,arXiv:2602.23330,primary,yes,preprint; artifact status incomplete,verify latest version metadata
+hubble2026,arXiv:2604.09601,primary,yes,preprint; artifact persistence/versioning,verify latest version metadata
+qrafti2026,arXiv:2604.18500,primary,yes,research automation not live execution,verify latest version metadata
+alphacrafter2026,arXiv:2605.05580,primary,yes,preprint; artifact release not recovered,verify latest version metadata
+agentictrading2026,arXiv:2605.19337,meta_anchor,no,meta-review anchor not primary evidence,verify latest version metadata
+portbench2026,arXiv:2605.27887,primary,yes,preprint; benchmark version sensitive,verify latest version metadata

@@ -1,0 +1,5 @@
+item,count,notes
+primary_studies_checked_by_second_author,30,"All core primary studies in the evidence matrix."
+field_level_code_checks,150,"Five fields per study: Split/PiT, Held-out, Costs, Exec., Art."
+fields_with_final_consensus_code,150,"Final codes accepted after author review and adjudication."
+unresolved_coding_disagreements,0,"No unresolved disagreements remained in the frozen evidence matrix."

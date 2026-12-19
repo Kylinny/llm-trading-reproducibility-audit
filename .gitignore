@@ -1,0 +1,22 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+
+# LaTeX build products
+*.aux
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+main.pdf
+
+# Third-party full text is intentionally local-only
+ancillary/prisma/fulltexts/
+ancillary/prisma/fulltext_text/
+
+# Raw market data lacks a confirmed redistribution license
+ancillary/data/large_fixed_universe/
+

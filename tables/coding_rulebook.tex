@@ -1,0 +1,21 @@
+\begin{table*}[!t]
+\caption{Coding Rulebook for Execution-Reproducibility Fields}
+\label{tab:coding_rulebook}
+\centering
+\scriptsize
+\begin{tabular}{p{0.17\textwidth}p{0.24\textwidth}p{0.24\textwidth}p{0.24\textwidth}}
+\toprule
+Field & Y & P & NR \\
+\midrule
+Split/PiT & Explicit dated train, validation, and test periods or a clear point-in-time protocol. & Dates, periods, or temporal controls are partially recoverable, but not enough for full reconstruction. & No recoverable split dates or point-in-time controls in the public manuscript or linked artifacts. \\
+Held-out & A temporally or otherwise independent test set is explicitly identified and separated from training, tuning, or prompt development. & Evaluation separation is suggested, but the independence of the reported test is not fully reconstructable. & No recoverable held-out evaluation protocol. \\
+Costs & Transaction costs, spreads, slippage, or turnover are explicitly modeled or reported. & Costs or turnover are mentioned, or can be approximately inferred, but the implementation is incomplete. & No recoverable cost, slippage, or turnover treatment. \\
+Execution & Signal formation and order timing are specified clearly enough to distinguish same-period and delayed execution. & Timing is implied by the environment or backtest description but not implementation-ready. & No recoverable execution-timing semantics. \\
+Universe & Asset universe and inclusion rules are specified with enough detail to assess survivorship or selection bias. & Universe is named but constituent timing or selection rules remain partial. & No recoverable universe-construction rule. \\
+Architecture & Agents, modules, roles, information flow, and decision interfaces are specified sufficiently to reconstruct the system design. & The architecture family or major components are named, but interfaces or workflow details remain incomplete. & No recoverable system-architecture description. \\
+Artifacts & Code, prompts, data identifiers, model versions, or reproducibility package are released. & Some artifacts are released or described, but not enough for independent replication. & No recoverable reproducibility artifacts. \\
+\bottomrule
+\end{tabular}
+\par\vspace{2pt}
+\begin{minipage}{0.94\textwidth}\footnotesize Ambiguous cases are coded conservatively. A field is marked Y only when the manuscript gives enough information for an informed reader to reconstruct or stress-test the assumption. N/A is reserved for a field genuinely outside a study's scope and is never used merely because reporting is absent.\end{minipage}
+\end{table*}

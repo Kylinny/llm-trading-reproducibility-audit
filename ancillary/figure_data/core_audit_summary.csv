@@ -1,0 +1,11 @@
+metric,category,count,total,notes
+artifact_availability,recoverable,18,30,"Public code, prompts, data identifiers, model versions, or benchmark artifacts are at least partially recoverable."
+artifact_availability,not_recovered,12,30,"No implementation-ready artifact package was recovered from public materials."
+point_in_time_or_split_basis,recoverable,25,30,"At least partial split, temporal, point-in-time, or benchmark-date information is recoverable."
+point_in_time_or_split_basis,not_recovered,5,30,"The public description does not provide enough temporal-basis information for audit coding."
+clear_held_out_evaluation,recoverable,21,30,"Held-out evaluation is explicit or strongly recoverable from the public manuscript."
+clear_held_out_evaluation,not_recovered,9,30,"Held-out or test-period separation remains unclear."
+cost_or_turnover_treatment,recoverable,14,30,"Transaction costs, spreads, slippage, turnover, fees, or comparable frictions are at least partially reported."
+cost_or_turnover_treatment,not_recovered,16,30,"Friction or turnover treatment is absent or not implementation-ready."
+execution_timing_or_semantics,recoverable,26,30,"Execution timing, action semantics, simulator mechanics, or portfolio translation rules are at least partially recoverable."
+execution_timing_or_semantics,not_recovered,4,30,"No recoverable execution semantics were identified from public materials."

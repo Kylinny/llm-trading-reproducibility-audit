@@ -1,0 +1,6 @@
+certifi>=2024.2.2
+numpy>=1.26
+pandas>=2.1
+Pillow>=10.0
+pypdf>=4.0
+

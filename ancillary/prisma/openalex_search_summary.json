@@ -1,0 +1,26 @@
+{
+  "search_date": "2026-10-04",
+  "database": "OpenAlex",
+  "queries": [
+    "\"large language model\" trading",
+    "\"LLM\" \"trading agent\"",
+    "\"multi-agent\" trading LLM",
+    "\"agentic AI\" trading",
+    "\"large language model\" portfolio management",
+    "\"large language model\" alpha mining",
+    "\"financial LLM\" backtest",
+    "\"large language model\" quantitative trading"
+  ],
+  "query_return_counts": {
+    "\"large language model\" trading": 109613,
+    "\"LLM\" \"trading agent\"": 580,
+    "\"multi-agent\" trading LLM": 16867,
+    "\"agentic AI\" trading": 7898,
+    "\"large language model\" portfolio management": 10639,
+    "\"large language model\" alpha mining": 6361,
+    "\"financial LLM\" backtest": 96,
+    "\"large language model\" quantitative trading": 40154
+  },
+  "records_retrieved_within_first_100_per_query": 796,
+  "unique_records_after_deduplication": 687
+}

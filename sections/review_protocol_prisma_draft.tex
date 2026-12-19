@@ -1,0 +1,47 @@
+\section{Systematic Scoping-Review Protocol}
+
+\subsection{Review Design and Question}
+
+This study is designed as a systematic scoping review with a nested execution-reproducibility evidence audit. Reporting follows PRISMA-ScR \cite{tricco2018prismascr}, the PRISMA 2020 flow logic \cite{prisma2020}, and PRISMA-S search-reporting principles \cite{rethlefsen2021prismas}. A scoping design is appropriate because the literature spans direct trading agents, portfolio and alpha-research systems, market simulations, and decision benchmarks with incompatible outcomes, markets, horizons, and evaluation protocols. A pooled meta-analysis would therefore imply a common estimand that the source literature does not provide.
+
+The review asks: among LLM-based or LLM-agent systems connected to trading, portfolio construction, alpha research, market simulation, or trade-relevant financial decisions, which execution and reproducibility assumptions are publicly recoverable, and where do reporting gaps prevent economic interpretation or independent reproduction?
+
+The publication window is January~1,~2023 through May~30,~2026. English-language journal articles, conference papers, accessible preprints, and technical reports are eligible. Secondary reviews are retained for background and citation searching but are not coded as primary evidence. The review was not prospectively registered. A dated protocol reconstructed and frozen during the post-rejection redesign is supplied with the review materials; this absence of prospective registration is treated as a limitation rather than obscured.
+
+\subsection{Information Sources and Search}
+
+Eight query families cover large language models, LLM agents, multi-agent trading, portfolio management, alpha mining, financial backtesting, and quantitative trading. The machine-readable search script records the exact strings, date bounds, returned metadata, query-level counts, and OpenAlex identifiers. The search was rerun on October~4,~2026 while preserving the prespecified publication cutoff of May~30,~2026. Because several broad query families produced very large result sets, the bounded search retained the first 100 relevance-ranked OpenAlex records per query family. This cap makes the review reproducible but introduces ranking-based selection risk; the review is systematic within the declared bounds rather than an exhaustive census. Citation searching from retained studies and prior financial-LLM reviews supplements the database search. Source versions are reconciled by DOI and normalized title, with the most complete accessible report retained.
+
+The bounded electronic search archived 796 query-level records. DOI/title deduplication removed 109 records, leaving 687 unique records for title and abstract screening. The raw JSON response, deduplicated CSV, search summary, scripts, and retrieval logs are included in the review materials so the search can be rerun or audited.
+
+\subsection{Eligibility and Screening}
+
+Eligibility is based on population, concept, and context. The population is an LLM, foundation model, or LLM-agent system. The concept is an empirical trading, portfolio, alpha-factor, market-simulation, or trade-relevant benchmark evaluation. The context is securities, cryptocurrencies, investment portfolios, or financial decisions with an explicit path to tradable action. Pure financial NLP, generic forecasting without a decision path, non-investment trading contexts, tutorials, editorials, and secondary reviews are excluded from the primary evidence set.
+
+Records are screened in two stages. Title/abstract screening applies cascading, fixed rules: concept screening first requires an LLM/agent term and a finance/trading term in the title or indexed abstract; title-level scope refinement then requires an LLM/agent and trade-relevant term in the title; and metadata/abstract triage removes secondary reviews, non-investment trading contexts, and conceptual or advisory studies without an empirical trade-evaluation claim. Together these rules provisionally exclude 586 records: 280 without a finance/trading concept, 28 without an LLM/agent concept, 260 at title-level scope refinement, eight secondary reviews or perspectives, seven non-investment trading records, and three conceptual or advisory records. The remaining 101 reports proceed to retrieval. Full-text screening uses E5--E10 and inclusion codes I1--I3. Machine-assisted triage is used only to prioritize retrieval and expose potentially relevant passages; it does not constitute a final eligibility decision. Direct PDF links, arXiv DOI reconstruction, SSRN delivery links, DOI landing pages, and open-access page links are attempted in sequence. Every retrieval attempt and successful file hash is logged.
+
+The audit measures reporting recoverability, not predictive validity, study quality, or risk of bias. A Y code means that an execution-relevant assumption can be reconstructed or stress-tested from public evidence; it does not imply that the assumption is economically realistic or that the reported strategy is profitable. Conversely, NR records absence of recovered evidence rather than proof that the underlying implementation omitted the feature. This distinction prevents the charting scheme from becoming an unsupported composite quality score.
+
+\input{tables/prisma_screening_summary}
+
+\begin{figure*}[!t]
+\centering
+\includegraphics[width=0.58\textwidth]{figures/prisma_flow_provisional.png}
+\caption{Provisional PRISMA-ScR flow. Counts are generated from archived search, deduplication, retrieval, and evidence-scan logs. Final inclusion requires reconciliation of the two blind author-validation packets.}
+\label{fig:prisma_flow}
+\end{figure*}
+
+\subsection{Data Charting and Audit Variables}
+
+For each provisionally eligible report, the charting form records study role, market and task scope, temporal split or point-in-time controls, held-out evaluation, cost or turnover treatment, execution semantics, universe construction, system-architecture reporting, and artifact availability. ``Y'' denotes explicit evidence detailed enough to reconstruct or stress-test the field, ``P'' denotes partial or indirect recoverability, ``NR'' denotes that no supporting evidence was recovered, and ``N/A'' denotes a field genuinely outside the study's scope. Architecture is charted as a descriptive-reporting variable, not as evidence of trading validity; this prevents architecture clarity from being asserted without direct coding.
+
+The extraction pipeline first identifies candidate passages using fixed regular expressions and stores the surrounding text. Two blind validation packets then present the study, field, and evidence excerpt without the machine-proposed code. Each author assigns Y, P, NR, or N/A and supplies a page or section anchor. Disagreements are reconciled by consensus. Until this reconciliation is complete, generated entries and aggregate counts remain provisional and are not used as final inferential claims.
+
+\input{tables/evaluation_risk_schema}
+\input{tables/coding_rulebook}
+
+\subsection{Synthesis}
+
+The synthesis is descriptive rather than meta-analytic. Final reporting will provide the PRISMA-ScR flow, study characteristics, field-level recoverability counts, direct-trading versus portfolio/alpha versus benchmark subgroups, and study-level caveats. No composite quality ranking is constructed because field applicability differs across study types and recoverability is not equivalent to empirical validity.
+
+\input{tables/prisma_expanded_matrix_provisional}
